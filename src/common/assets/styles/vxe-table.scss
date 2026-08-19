@@ -36,3 +36,21 @@
     }
   }
 }
+
+/* 恢复 4.6 版本弹窗 loading 样式 */
+.vxe-modal--v46.vxe-modal--wrapper.is--loading {
+  .vxe-modal--footer,
+  .vxe-modal--header {
+    &:before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      user-select: none;
+      background-color: var(--vxe-ui-loading-background-color);
+    }
+  }
+}

@@ -29,7 +29,8 @@
     "screenfull": "6.0.2",
     "vue": "3.5.39",
     "vue-router": "5.1.0",
-    "vxe-table": "4.6.25"
+    "vxe-pc-ui": "4.17.3",
+    "vxe-table": "4.20.12"
   },
   "devDependencies": {
     "@antfu/eslint-config": "9.1.0",

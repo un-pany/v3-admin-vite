@@ -6,92 +6,63 @@
 
 :root {
   /* color */
-  --vxe-font-color: var(--el-text-color-regular);
-  --vxe-primary-color: var(--el-color-primary);
-  --vxe-success-color: var(--el-color-success);
-  --vxe-info-color: var(--el-color-info);
-  --vxe-warning-color: var(--el-color-warning);
-  --vxe-danger-color: var(--el-color-danger);
+  --vxe-ui-font-color: var(--el-text-color-regular);
+  --vxe-ui-font-lighten-color: var(--el-text-color-primary);
+  --vxe-ui-font-darken-color: var(--el-text-color-secondary);
+  --vxe-ui-font-disabled-color: var(--el-text-color-disabled);
 
-  --vxe-font-lighten-color: var(--el-text-color-primary);
-  --vxe-primary-lighten-color: var(--el-color-primary-light-3);
-  --vxe-success-lighten-color: var(--el-color-success-light-3);
-  --vxe-info-lighten-color: var(--el-color-info-light-3);
-  --vxe-warning-lighten-color: var(--el-color-warning-light-3);
-  --vxe-danger-lighten-color: var(--el-color-danger-light-3);
+  /*font status color*/
+  --vxe-ui-font-primary-color: var(--el-color-primary);
+  --vxe-ui-font-primary-lighten-color: var(--el-color-primary-light-3);
+  --vxe-ui-font-primary-darken-color: var(--el-color-primary-dark-2);
+  --vxe-ui-font-primary-disabled-color: var(--el-color-primary-light-5);
 
-  --vxe-font-darken-color: var(--el-text-color-secondary);
-  --vxe-primary-darken-color: var(--el-color-primary-dark-2);
-  --vxe-success-darken-color: var(--el-color-success-dark-2);
-  --vxe-info-darken-color: var(--el-color-info-dark-2);
-  --vxe-warning-darken-color: var(--el-color-warning-dark-2);
-  --vxe-danger-darken-color: var(--el-color-danger-dark-2);
+  --vxe-ui-status-success-color: var(--el-color-success);
+  --vxe-ui-status-info-color: var(--el-color-info);
+  --vxe-ui-status-warning-color: var(--el-color-warning);
+  --vxe-ui-status-danger-color: var(--el-color-danger);
 
-  --vxe-font-disabled-color: var(--el-text-color-disabled);
-  --vxe-primary-disabled-color: var(--el-color-primary-light-5);
-  --vxe-success-disabled-color: var(--el-color-success-light-5);
-  --vxe-info-disabled-color: var(--el-color-info-light-5);
-  --vxe-warning-disabled-color: var(--el-color-warning-light-5);
-  --vxe-danger-disabled-color: var(--el-color-danger-light-5);
+  --vxe-ui-status-success-lighten-color: var(--el-color-success-light-3);
+  --vxe-ui-status-info-lighten-color: var(--el-color-info-light-3);
+  --vxe-ui-status-warning-lighten-color: var(--el-color-warning-light-3);
+  --vxe-ui-status-danger-lighten-color: var(--el-color-danger-light-3);
+
+  --vxe-ui-status-success-darken-color: var(--el-color-success-dark-2);
+  --vxe-ui-status-info-darken-color: var(--el-color-info-dark-2);
+  --vxe-ui-status-warning-darken-color: var(--el-color-warning-dark-2);
+  --vxe-ui-status-danger-darken-color: var(--el-color-danger-dark-2);
+
+  --vxe-ui-status-success-disabled-color: var(--el-color-success-light-5);
+  --vxe-ui-status-info-disabled-color: var(--el-color-info-light-5);
+  --vxe-ui-status-warning-disabled-color: var(--el-color-warning-light-5);
+  --vxe-ui-status-danger-disabled-color: var(--el-color-danger-light-5);
+
+  /*base*/
+  --vxe-ui-base-popup-border-color: var(--el-border-color);
+
+  /* layout */
+  --vxe-ui-layout-background-color: var(--el-bg-color);
 
   /* input/radio/checkbox */
-  --vxe-input-border-color: var(--el-border-color);
-  --vxe-input-disabled-color: var(--el-text-color-disabled);
-  --vxe-input-disabled-background-color: var(--el-fill-color-light);
-  --vxe-input-placeholder-color: var(--el-text-color-placeholder);
-
-  /* popup */
-  --vxe-table-popup-border-color: var(--el-border-color);
+  --vxe-ui-input-border-color: var(--el-border-color);
+  --vxe-ui-input-disabled-color: var(--el-text-color-disabled);
+  --vxe-ui-input-disabled-background-color: var(--el-fill-color-light);
+  --vxe-ui-input-placeholder-color: var(--el-text-color-placeholder);
 
   /* table */
-  --vxe-table-header-font-color: var(--el-text-color-regular);
-  --vxe-table-footer-font-color: var(--el-text-color-regular);
-  --vxe-table-border-color: var(--el-border-color-lighter);
-  --vxe-table-header-background-color: var(--el-bg-color);
-  --vxe-table-body-background-color: var(--el-bg-color);
-  --vxe-table-footer-background-color: var(--el-bg-color);
-
-  --vxe-table-row-hover-background-color: var(--el-fill-color-light);
-  --vxe-table-row-current-background-color: var(--el-fill-color-light);
-  --vxe-table-row-hover-current-background-color: var(--el-fill-color-light);
-
-  --vxe-table-checkbox-range-background-color: var(--el-fill-color-light);
-
-  /* menu */
-  --vxe-table-menu-background-color: var(--el-bg-color-overlay);
+  --vxe-ui-table-border-color: var(--el-border-color-lighter);
+  --vxe-ui-table-header-background-color: var(--el-bg-color);
+  --vxe-ui-table-row-hover-background-color: var(--el-fill-color-light);
+  --vxe-ui-table-row-current-background-color: var(--el-fill-color-light);
+  --vxe-ui-table-row-hover-current-background-color: var(--el-fill-color-light);
 
   /* loading */
-  --vxe-loading-color: var(--el-color-primary);
-  --vxe-loading-background-color: var(--el-mask-color);
-
-  /* validate */
-  --vxe-table-validate-error-color: var(--el-color-danger);
-
-  /* toolbar */
-  --vxe-toolbar-background-color: var(--el-bg-color);
-  --vxe-toolbar-custom-active-background-color: var(--el-bg-color-overlay);
-  --vxe-toolbar-panel-background-color: var(--el-bg-color-overlay);
-
-  /* pager */
-  --vxe-pager-background-color: var(--el-bg-color);
+  --vxe-ui-loading-color: var(--el-color-primary);
+  --vxe-ui-loading-background-color: var(--el-mask-color);
 
   /* modal */
-  --vxe-modal-header-background-color: var(--el-bg-color);
-  --vxe-modal-body-background-color: var(--el-bg-color);
-  --vxe-modal-border-color: var(--el-border-color);
-
-  /* button */
-  --vxe-button-default-background-color: var(--el-bg-color-overlay);
-
-  /* input */
-  --vxe-input-background-color: var(--el-fill-color-blank);
-  --vxe-input-panel-background-color: var(--el-fill-color-blank);
+  --vxe-ui-modal-header-background-color: var(--el-bg-color);
 
   /* form */
-  --vxe-form-background-color: var(--el-bg-color);
-  --vxe-form-validate-error-color: var(--el-color-danger);
-
-  /* select */
-  --vxe-select-option-hover-background-color: var(--el-bg-color-overlay);
-  --vxe-select-panel-background-color: var(--el-bg-color);
+  --vxe-ui-form-validate-error-color: var(--el-color-danger);
 }
