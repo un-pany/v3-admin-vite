@@ -50,9 +50,12 @@ importers:
       vue-router:
         specifier: 5.1.0
         version: 5.1.0(@vue/compiler-sfc@3.5.39)(esbuild@0.27.2)(pinia@3.0.4(typescript@5.9.3)(vue@3.5.39(typescript@5.9.3)))(rolldown@1.1.5)(rollup@4.62.2)(vite@7.3.6(@types/node@26.1.1)(jiti@2.7.0)(lightningcss@1.32.0)(sass-embedded@1.78.0)(sass@1.100.0)(yaml@2.9.0))(vue@3.5.39(typescript@5.9.3))
+      vxe-pc-ui:
+        specifier: 4.17.3
+        version: 4.17.3(vue@3.5.39(typescript@5.9.3))
       vxe-table:
-        specifier: 4.6.25
-        version: 4.6.25(vue@3.5.39(typescript@5.9.3))
+        specifier: 4.20.12
+        version: 4.20.12
     devDependencies:
       '@antfu/eslint-config':
         specifier: 9.1.0
@@ -1686,6 +1689,11 @@ packages:
     resolution: {integrity: sha512-bZpge9eSXwa4ToSiqJ7j6KRwhAsneMFoSz3LMWKQDkqimm3D/tbFlrklrs/IOqC8tEcYmXQZJ6N0UrjhBirVCg==}
     peerDependencies:
       vue: ^3.5.0
+
+  '@vxe-ui/core@4.4.20':
+    resolution: {integrity: sha512-PYsssySS4cK3M2nahIRGcIRjQvnsDA/AB9Ie1fu5zAFRaUGTpyHh62sSRi1qNSsqpDiABEYquOSrexZ/NG6akw==}
+    peerDependencies:
+      vue: ^3.2.0
 
   '@xmldom/xmldom@0.8.13':
     resolution: {integrity: sha512-KRYzxepc14G/CEpEGc3Yn+JKaAeT63smlDr+vjB8jRfgTBBI9wRj/nkQEO+ucV8p8I9bfKLWp37uHgFrbntPvw==}
@@ -4248,10 +4256,11 @@ packages:
       typescript:
         optional: true
 
-  vxe-table@4.6.25:
-    resolution: {integrity: sha512-rFhGh8w+420cdnIasQKisiKagz9F/iNieB/z6v0j4GcsMfGHEmSJ72YrHcXogQh4wNlCzKVfb7rl7nREL5eIOg==}
-    peerDependencies:
-      vue: ^3.2.28
+  vxe-pc-ui@4.17.3:
+    resolution: {integrity: sha512-h1BEQj7Zch53dqGMX2hMcCZdS7i7MugMawBIQj9V6xT1ZHQV19Bni3VefeP0tS9ycD2s3v1O6b69v0Lpu7QKAw==}
+
+  vxe-table@4.20.12:
+    resolution: {integrity: sha512-7vYORN4LOY67C/jR0ZpX3rxiU4odW/okWRZBL9PGb4qBtzo/0dlHKblvmBd7AyuxIvUX/xrkd2p3DkAwTGQGdQ==}
 
   webpack-virtual-modules@0.6.2:
     resolution: {integrity: sha512-66/V2i5hQanC51vBQKPH4aI8NMAcBW59FVBs+rC7eGHupMyfn34q7rZIE+ETlJ+XTevqfUhVVBgSUNSW2flEUQ==}
@@ -4313,8 +4322,8 @@ packages:
       utf-8-validate:
         optional: true
 
-  xe-utils@3.9.1:
-    resolution: {integrity: sha512-Ujk5UmoH6Iaqhgz3oGwfCXVcMdUJKlXnfvLABdnMyseMG0eHsX2mcCvLd/8sGlIXtfwsprI9bW7vgcVognLmqQ==}
+  xe-utils@4.0.12:
+    resolution: {integrity: sha512-4y2OXEVlXHoBMSyzdAcXDM9oyb8EL9U4LIEq642JO0liULVpC9U5aEiVv2xbS9hhoebYCMdZZYASqh/7H5Wd0Q==}
 
   xml-name-validator@4.0.0:
     resolution: {integrity: sha512-ICP2e+jsHvAj2E2lIHxa5tjXRlKDJo4IdvPvCXbXQGdzSfmSpNVyIKMvoZHjDY9DP0zV17iI85o90vRFXNccRw==}
@@ -5758,6 +5767,12 @@ snapshots:
   '@vueuse/shared@14.3.0(vue@3.5.39(typescript@5.9.3))':
     dependencies:
       vue: 3.5.39(typescript@5.9.3)
+
+  '@vxe-ui/core@4.4.20(vue@3.5.39(typescript@5.9.3))':
+    dependencies:
+      dom-zindex: 1.0.7
+      vue: 3.5.39(typescript@5.9.3)
+      xe-utils: 4.0.12
 
   '@xmldom/xmldom@0.8.13': {}
 
@@ -8599,11 +8614,13 @@ snapshots:
     optionalDependencies:
       typescript: 5.9.3
 
-  vxe-table@4.6.25(vue@3.5.39(typescript@5.9.3)):
+  vxe-pc-ui@4.17.3(vue@3.5.39(typescript@5.9.3)):
     dependencies:
-      dom-zindex: 1.0.7
-      vue: 3.5.39(typescript@5.9.3)
-      xe-utils: 3.9.1
+      '@vxe-ui/core': 4.4.20(vue@3.5.39(typescript@5.9.3))
+    transitivePeerDependencies:
+      - vue
+
+  vxe-table@4.20.12: {}
 
   webpack-virtual-modules@0.6.2: {}
 
@@ -8668,7 +8685,7 @@ snapshots:
 
   ws@8.21.0: {}
 
-  xe-utils@3.9.1: {}
+  xe-utils@4.0.12: {}
 
   xml-name-validator@4.0.0: {}
 
