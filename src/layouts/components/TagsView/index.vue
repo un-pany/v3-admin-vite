@@ -51,8 +51,9 @@ function isAffix(tag: TagView) {
 function filterAffixTags(routes: RouteRecordRaw[], basePath = "/") {
   const tags: TagView[] = []
   routes.forEach((route) => {
+    // 先把父级路径与当前路由路径合并，保证递归时传入的始终是绝对路径
+    const tagPath = path.resolve(basePath, route.path)
     if (isAffix(route)) {
-      const tagPath = path.resolve(basePath, route.path)
       tags.push({
         fullPath: tagPath,
         path: tagPath,
@@ -61,7 +62,7 @@ function filterAffixTags(routes: RouteRecordRaw[], basePath = "/") {
       })
     }
     if (route.children) {
-      const childTags = filterAffixTags(route.children, route.path)
+      const childTags = filterAffixTags(route.children, tagPath)
       tags.push(...childTags)
     }
   })
