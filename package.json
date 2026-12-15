@@ -50,7 +50,7 @@
     "unplugin-auto-import": "21.0.0",
     "unplugin-svg-component": "0.12.6",
     "unplugin-vue-components": "32.1.0",
-    "vite": "7.3.6",
+    "vite": "7.3.8",
     "vite-plugin-mcp": "0.3.2",
     "vite-svg-loader": "5.1.1",
     "vitest": "4.1.10",
