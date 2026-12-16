@@ -63,6 +63,13 @@ pnpm i
 pnpm dev
 ```
 
+### 常见问题
+
+- 执行 `pnpm i` 报 engines 错误：请使用 Node.js 20.x 或 22+，可用 `node -v` 查看当前版本。
+- 拉依赖特别慢：先执行 `pnpm config set registry https://registry.npmmirror.com` 换源，再重新 `pnpm i`。
+- 启动时提示端口被占用：关掉占用该端口的程序，或在 `vite.config.ts` 里调整 `server.port`。
+-
+
 </details>
 
 <details>
